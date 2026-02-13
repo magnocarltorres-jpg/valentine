@@ -1,0 +1,164 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-image: url('we.jfif'); /* replace with your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: purple;
+    font-size: 60px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* ===== BUTTONS ===== */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 22px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.yes-btn {
+    background: linear-gradient(45deg, #ff4b5c, #ff6f91);
+    color: white;
+}
+
+.yes-btn:hover {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+.no-btn {
+    background: linear-gradient(45deg, #ffe066, #ff6b6b);
+    color: white;
+}
+
+.no-btn:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* ===== HIDDEN ELEMENTS ===== */
+.hidden {
+    display: none;
+}
+
+/* ===== LOVE MESSAGE ===== */
+.love-message p {
+    background: rgba(255,255,255,0.9);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: red;
+    max-width: 90%;
+    margin: 20px auto;
+}
+
+/* ===== MUSIC LINK ===== */
+.music-link a {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+    margin-top: 20px;
+}
+
+.music-link a:hover {
+    transform: scale(1.1);
+}
+
+/* ===== CARD CONTAINER ===== */
+.card-container {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ===== CARD DESIGN ===== */
+.card {
+    width: 180px;
+    height: 230px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255,0,0,0.8);
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover .card-text {
+    opacity: 1;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width: 768px) {
+    h1 { font-size: 50px; }
+    button { font-size: 20px; padding: 12px 25px; }
+    .card { width: 160px; height: 200px; }
+    .love-message p { font-size: 18px; }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 36px; }
+    button { font-size: 18px; padding: 10px 20px; }
+    .card { width: 140px; height: 180px; }
+    .love-message p { font-size: 16px; padding: 10px; }
+}
